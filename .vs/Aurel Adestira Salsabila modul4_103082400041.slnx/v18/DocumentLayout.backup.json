@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "D:\\tugas_alpro\\Semester4\\Aurel Adestira Salsabila modul4_103082400041\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0A1A0848-D686-42D1-BED9-0AF0804595A1}|Aurel Adestira Salsabila modul4_103082400041\\Aurel Adestira Salsabila modul4_103082400041.csproj|d:\\tugas_alpro\\semester4\\aurel adestira salsabila modul4_103082400041\\aurel adestira salsabila modul4_103082400041\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0A1A0848-D686-42D1-BED9-0AF0804595A1}|Aurel Adestira Salsabila modul4_103082400041\\Aurel Adestira Salsabila modul4_103082400041.csproj|solutionrelative:aurel adestira salsabila modul4_103082400041\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FF808825-72FC-A4D1-8E01-42999DBF9C16}|Aurel Adestira Salsabila modul4_103082400041\\Aurel Adestira Salsabila modul4_103082400041.csproj|d:\\tugas_alpro\\semester4\\aurel adestira salsabila modul4_103082400041\\aurel adestira salsabila modul4_103082400041\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF808825-72FC-A4D1-8E01-42999DBF9C16}|Aurel Adestira Salsabila modul4_103082400041\\Aurel Adestira Salsabila modul4_103082400041.csproj|solutionrelative:aurel adestira salsabila modul4_103082400041\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF808825-72FC-A4D1-8E01-42999DBF9C16}|Aurel Adestira Salsabila modul4_103082400041\\Aurel Adestira Salsabila modul4_103082400041.csproj|d:\\tugas_alpro\\semester4\\aurel adestira salsabila modul4_103082400041\\aurel adestira salsabila modul4_103082400041\\kodebuah.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF808825-72FC-A4D1-8E01-42999DBF9C16}|Aurel Adestira Salsabila modul4_103082400041\\Aurel Adestira Salsabila modul4_103082400041.csproj|solutionrelative:aurel adestira salsabila modul4_103082400041\\kodebuah.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,8 +18,21 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "KodeBuah.cs",
+              "DocumentMoniker": "D:\\tugas_alpro\\Semester4\\Aurel Adestira Salsabila modul4_103082400041\\Aurel Adestira Salsabila modul4_103082400041\\KodeBuah.cs",
+              "RelativeDocumentMoniker": "Aurel Adestira Salsabila modul4_103082400041\\KodeBuah.cs",
+              "ToolTip": "D:\\tugas_alpro\\Semester4\\Aurel Adestira Salsabila modul4_103082400041\\Aurel Adestira Salsabila modul4_103082400041\\KodeBuah.cs",
+              "RelativeToolTip": "Aurel Adestira Salsabila modul4_103082400041\\KodeBuah.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T06:28:47.779Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -24,7 +41,7 @@
               "RelativeDocumentMoniker": "Aurel Adestira Salsabila modul4_103082400041\\Program.cs",
               "ToolTip": "D:\\tugas_alpro\\Semester4\\Aurel Adestira Salsabila modul4_103082400041\\Aurel Adestira Salsabila modul4_103082400041\\Program.cs",
               "RelativeToolTip": "Aurel Adestira Salsabila modul4_103082400041\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-15T06:24:37.98Z",
               "EditorCaption": ""
