@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Aurel Adestira Salsabila modul4_103082400041")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+29f8cfaa045ee591518f8f9d88af4bab32c8621d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5e93f62773c05c992de598e90ee90d2ff9de96d6")]
 [assembly: System.Reflection.AssemblyProductAttribute("Aurel Adestira Salsabila modul4_103082400041")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Aurel Adestira Salsabila modul4_103082400041")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
